@@ -1,0 +1,9 @@
+ class Addition{
+    public static void main(String args[])
+    {
+        int a=45,b=34,sum;
+        sum=a+b;
+        Systum.out.println("sum is "+sum);
+
+    }
+}
